@@ -2,13 +2,13 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{2eece3c7-f2cc-4c8d-91db-7cf5521abf02}">
 		<property name="name">
-			<value>Weapon Attack</value>
+			<value>Ply_Melee</value>
 		</property>
 		<property name="outputFormat">
 			<value>2</value>
 		</property>
 		<relationship name="folder">
-			<destination>{d1505209-5f7b-44cf-bd61-87d9f91f3a5c}</destination>
+			<destination>{739b0c59-a1a8-47ab-b090-651a8214fcc3}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{b02d12e1-fc1e-4207-9936-e75d44b1d12b}</destination>
@@ -88,6 +88,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{124bbe22-8248-4a44-8532-9190d1343b75}">
+		<property name="volume">
+			<value>-5.5</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{6c4f07ac-48b1-4190-9ac5-cce1aeca8317}</destination>
 		</relationship>
@@ -152,13 +155,36 @@
 	<object class="MixerBusPanner" id="{632602de-6ca5-4e8e-92ae-1bd69b55d0ba}" />
 	<object class="MixerBusEffectChain" id="{6c4f07ac-48b1-4190-9ac5-cce1aeca8317}">
 		<relationship name="effects">
+			<destination>{3db92b9f-37cf-4023-a55f-63618b8fb3ca}</destination>
+			<destination>{096b5f00-2e19-4200-b527-46340f041a01}</destination>
+			<destination>{5104c936-f288-4f98-9df9-bfb5a019dbfa}</destination>
 			<destination>{7adc578d-ff98-4c9f-a1f8-2722a4567cd0}</destination>
+			<destination>{92d56898-0ea0-4475-91d1-e7fad06d1383}</destination>
 			<destination>{2590a47d-427b-47c2-bb22-7450c82b1cec}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{a257877e-3715-4d78-9701-3977ca8289eb}" />
 	<object class="SingleSound" id="{0a777f48-45ed-4af5-b634-835eea22a41e}" />
 	<object class="MixerBusFader" id="{19f2fcae-5da1-4241-9412-992c4cb0dfd5}" />
+	<object class="FlangerEffect" id="{3db92b9f-37cf-4023-a55f-63618b8fb3ca}">
+		<property name="rate">
+			<value>14</value>
+		</property>
+		<property name="mix">
+			<value>92</value>
+		</property>
+	</object>
+	<object class="TremoloEffect" id="{096b5f00-2e19-4200-b527-46340f041a01}" />
+	<object class="DistortionEffect" id="{5104c936-f288-4f98-9df9-bfb5a019dbfa}">
+		<property name="level">
+			<value>0.680000007</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{7adc578d-ff98-4c9f-a1f8-2722a4567cd0}" />
+	<object class="TransceiverEffect" id="{92d56898-0ea0-4475-91d1-e7fad06d1383}">
+		<property name="channel">
+			<value>11</value>
+		</property>
+	</object>
 	<object class="SpatialiserEffect" id="{2590a47d-427b-47c2-bb22-7450c82b1cec}" />
 </objects>
