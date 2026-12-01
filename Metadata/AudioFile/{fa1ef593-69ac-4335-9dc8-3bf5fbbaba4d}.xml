@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{fa1ef593-69ac-4335-9dc8-3bf5fbbaba4d}">
+		<property name="assetPath">
+			<value>untitled-001.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.38158730158730159</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d59976c1-2dc8-4ec9-bc09-df545c102224}</destination>
+		</relationship>
+	</object>
+</objects>

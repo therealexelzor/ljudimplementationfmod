@@ -167,6 +167,9 @@
 	<object class="SingleSound" id="{0a777f48-45ed-4af5-b634-835eea22a41e}" />
 	<object class="MixerBusFader" id="{19f2fcae-5da1-4241-9412-992c4cb0dfd5}" />
 	<object class="FlangerEffect" id="{3db92b9f-37cf-4023-a55f-63618b8fb3ca}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
 		<property name="rate">
 			<value>14</value>
 		</property>
@@ -174,14 +177,24 @@
 			<value>92</value>
 		</property>
 	</object>
-	<object class="TremoloEffect" id="{096b5f00-2e19-4200-b527-46340f041a01}" />
+	<object class="TremoloEffect" id="{096b5f00-2e19-4200-b527-46340f041a01}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
+	</object>
 	<object class="DistortionEffect" id="{5104c936-f288-4f98-9df9-bfb5a019dbfa}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
 		<property name="level">
 			<value>0.680000007</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{7adc578d-ff98-4c9f-a1f8-2722a4567cd0}" />
 	<object class="TransceiverEffect" id="{92d56898-0ea0-4475-91d1-e7fad06d1383}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
 		<property name="channel">
 			<value>11</value>
 		</property>
