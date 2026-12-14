@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{101bdc3a-6fa4-4073-aca0-b2981d28e988}">
+		<property name="name">
+			<value>Windstrength</value>
+		</property>
+		<relationship name="folder">
+			<destination>{22bf615e-6316-479b-ac1e-11ecffa0f6c1}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{5741f16a-4136-4c82-bb56-f99eb497e6dc}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{5741f16a-4136-4c82-bb56-f99eb497e6dc}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
