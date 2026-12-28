@@ -104,6 +104,9 @@
 		<property name="start">
 			<value>1</value>
 		</property>
+		<property name="volume">
+			<value>-23</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{b8b5857f-4d00-4073-88db-1b77eff52c08}</destination>
 		</relationship>
