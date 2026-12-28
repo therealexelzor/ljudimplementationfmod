@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{af372549-5b5b-4d6f-8237-200e6495e44f}">
+		<property name="color">
+			<value>Red Light 1</value>
+		</property>
+		<property name="name">
+			<value>Gunner</value>
+		</property>
+		<relationship name="folder">
+			<destination>{1c7489f8-d80a-43a9-a3f4-eabee6eaf430}</destination>
+		</relationship>
+	</object>
+</objects>
